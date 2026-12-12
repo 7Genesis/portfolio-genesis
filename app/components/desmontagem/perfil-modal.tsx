@@ -28,8 +28,9 @@ export function PerfilModal({ open, onClose }: { open: boolean; onClose: () => v
         </div>
       </div>
       <ul className="dm-facts">
-        <li>Estagiário Full Stack no SAAE Juazeiro (desde ago/2026)</li>
-        <li>App do cidadão na Google Play, com 185 testes automatizados</li>
+        <li>Desenvolvedor júnior na Autocenter App, à tarde (desde nov/2026)</li>
+        <li>Estagiário de desenvolvimento no SAAE Juazeiro, de manhã (desde ago/2026), app na Google Play, com quase 800 instalações e cerca de 500 usuários ativos por mês</li>
+        <li>Ciência da Computação na Estácio, em andamento</li>
         <li>Projetos próprios com CI: LeadFlow Engine, StockFlow e CreditFlow</li>
       </ul>
       <div className="dm-btns">
