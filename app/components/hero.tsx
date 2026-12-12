@@ -83,7 +83,7 @@ export default function Hero() {
             Desenvolvedor Backend e Full Stack Júnior
           </p>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">
-            Construo APIs e serviços com Node.js, TypeScript, NestJS, Python e PostgreSQL, além de aplicações web e mobile com React, Next.js e React Native. Meu foco principal é backend, integrações e qualidade de entrega. Atualmente, desenvolvo soluções digitais no SAAE Juazeiro enquanto curso Ciência da Computação e Engenharia de Software.
+            Construo APIs e serviços com Node.js, TypeScript, NestJS, Python e PostgreSQL, além de aplicações web e mobile com React, Next.js e React Native. Meu foco principal é backend, integrações e qualidade de entrega. De manhã, sou estagiário de desenvolvimento no SAAE Juazeiro, com atendimento por WhatsApp com IA (LLM/RAG) e o app do cidadão na Google Play, hoje com quase 800 instalações e cerca de 500 usuários ativos por mês. À tarde, sou desenvolvedor júnior na Autocenter App, com atendimento por WhatsApp com IA integrado ao ERP de autopeças. Curso Ciência da Computação na Estácio. Juazeiro/BA, remoto para todo o Brasil.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">

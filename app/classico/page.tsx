@@ -28,11 +28,11 @@ const featured = [
   },
   {
     id: 'project-app-cidadao', n: '03', title: 'App do cidadão', note: 'Google Play · React Native',
-    description: 'Reescrita do aplicativo de Flutter para React Native e TypeScript. Faturas, serviços e chamados em um app com 185 testes automatizados.',
-    stack: 'React Native · Expo · TypeScript · 185 testes',
+    description: 'Reescrita do aplicativo de Flutter para React Native e TypeScript. Faturas, serviços e chamados em um app publicado na Google Play, hoje com quase 800 instalações e cerca de 500 usuários ativos por mês.',
+    stack: 'React Native · Expo · TypeScript · 792 instalações',
     href: 'https://play.google.com/store/apps/details?id=com.saaejuazeiro.app', link: 'Ver na Google Play',
     detail: 'A reescrita modernizou a base do app e manteve em um só lugar as funções usadas pelos moradores.',
-    flow: [{ label: 'Origem', value: 'Flutter' }, { label: 'Nova base', value: 'React Native' }, { label: 'Verificação', value: '185 testes' }],
+    flow: [{ label: 'Origem', value: 'Flutter' }, { label: 'Nova base', value: 'React Native' }, { label: 'Uso real', value: '792 instalações' }],
   },
 ];
 
@@ -51,7 +51,8 @@ const experience = [
   { period: '2025 — 2026', title: 'Assistente de Compras', company: 'Gráfica Copylan', text: 'Negociação com fornecedores, acompanhamento de pedidos e controles operacionais. Redução de cerca de 10% nos custos negociados.' },
   { period: '2026', title: 'Gestor de Tráfego Pago', company: 'NovaLab', text: 'Campanhas de aquisição com Meta Pixel, Conversion API e GTM. Rotina orientada por CPA, CPC, CTR e ROAS.' },
   { period: '2025 — atual', title: 'Desenvolvedor Backend', company: 'Projetos próprios e freelance', text: 'APIs, automações, produtos web e landing pages. Do levantamento do problema ao deploy e acompanhamento.' },
-  { period: '2026 — atual', title: 'Estagiário de Desenvolvimento', company: 'SAAE Juazeiro', text: 'Integrações em Python/Django, atendimento por WhatsApp, colaboração em pull requests e reescrita do app do cidadão em React Native.' },
+  { period: 'ago/2026 — atual', title: 'Estagiário de Desenvolvimento (manhã)', company: 'SAAE Juazeiro', text: 'Integrações em Python/Django com o GSAN, atendimento por WhatsApp e webchat com IA (LLM/RAG), colaboração em pull requests e app do cidadão em React Native na Google Play, hoje com quase 800 instalações e cerca de 500 usuários ativos por mês.' },
+  { period: 'nov/2026 — atual', title: 'Desenvolvedor Backend e Full Stack Júnior (tarde)', company: 'Autocenter App', text: 'Atendimento por WhatsApp com IA integrado ao ERP de autocentros e autopeças, consulta de peças em estoque, encaminhamento por setor e painel de atendimento. NestJS, TypeScript, PostgreSQL e Redis.' },
 ];
 
 const repositories = [
@@ -116,10 +117,10 @@ export default function Portfolio() {
           <Reveal>
             <h2>Antes do código, <i>o problema.</i></h2>
             <p className="folio-intro__lead">Passei por vendas, compras e marketing antes de encontrar na tecnologia uma forma de resolver as coisas que eu via de perto.</p>
-            <p>Hoje curso Ciência da Computação e Engenharia de Software. No SAAE de Juazeiro, trabalho em sistemas usados por moradores e pela equipe de atendimento. Gosto de entender o fluxo inteiro: quem precisa, o que acontece com os dados e como saber se a solução funcionou.</p>
+            <p>Hoje curso Ciência da Computação na Estácio. No SAAE de Juazeiro, de manhã, e na Autocenter App, à tarde, trabalho em sistemas em produção usados por moradores, clientes e equipes de atendimento. Gosto de entender o fluxo inteiro: quem precisa, o que acontece com os dados e como saber se a solução funcionou.</p>
           </Reveal>
           <div className="folio-intro__facts">
-            <div><strong>185</strong><span>testes automatizados no app</span></div>
+            <div><strong>792</strong><span>instalações no app do cidadão</span></div>
             <div><strong>8 mil</strong><span>linhas migradas de Dart</span></div>
             <div><strong>10+</strong><span>repositórios públicos</span></div>
           </div>
@@ -175,7 +176,7 @@ export default function Portfolio() {
                       <figure className="projeto-visual__aparelho">
                         <Image src="/evidence/saae-inicio.jpg" alt="" width={230} height={500} sizes="120px" />
                       </figure>
-                      <div><strong>185</strong><span>testes automatizados</span><i>Flutter <b>→</b> React Native</i></div>
+                      <div><strong>792</strong><span>instalações no app</span><i>Flutter <b>→</b> React Native</i></div>
                     </div>
                     <span className="projeto-visual__rodape">FATURAS <span>·</span> SERVIÇOS <span>·</span> CHAMADOS</span>
                   </div>
@@ -206,7 +207,7 @@ export default function Portfolio() {
           <Reveal><h2>O que uso<br />para <i>fazer acontecer.</i></h2></Reveal>
         </div>
         <div className="folio-stack__columns">
-          <div><span>01 / SERVIÇOS</span><h3>Backend</h3><p>Node.js · NestJS · Python · Django · .NET · REST · JWT</p></div>
+          <div><span>01 / SERVIÇOS</span><h3>Backend</h3><p>Python · Django · Node.js · NestJS · APIs REST · LLM/RAG · JWT</p></div>
           <div><span>02 / DADOS</span><h3>Persistência</h3><p>PostgreSQL · Redis · Prisma · SQL · Celery · BullMQ</p></div>
           <div><span>03 / PRODUTO</span><h3>Aplicações</h3><p>TypeScript · React · React Native · Expo · Next.js · Docker</p></div>
         </div>
@@ -231,9 +232,8 @@ export default function Portfolio() {
         <div className="folio-study">
           <span>EM PARALELO</span>
           <div><strong>Ciência da Computação</strong><small>Estácio · cursando</small></div>
-          <div><strong>Engenharia de Software</strong><small>Unigrande · cursando</small></div>
           <div><strong>Análise de Dados</strong><small>EBAC · em andamento</small></div>
-          <div><strong>Power BI · Data Science</strong><small>Data Science Academy · concluído</small></div>
+          <div><strong>Power BI · Excel Avançado</strong><small>Data Science Academy · concluído</small></div>
           <div><strong>AWS Cloud Quest: Cloud Practitioner</strong><small>AWS Skill Builder · concluído · <a href="https://www.credly.com/badges/81c82451-8407-4a58-8b8e-9325bb57b01c/public_url" target="_blank" rel="noopener noreferrer">badge Credly</a></small></div>
         </div>
       </section>
@@ -251,7 +251,7 @@ export default function Portfolio() {
       <footer id="contato" className="folio-footer">
         <FolioLabel n="06">Próxima conversa</FolioLabel>
         <div className="folio-footer__content"><h2>Tem um problema<br />interessante?</h2><a href="https://wa.me/5574998055726?text=Ol%C3%A1%20Genesis%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%21" target="_blank" rel="noreferrer">Me conta. <ArrowUpRight /></a></div>
-        <div className="folio-footer__bottom"><span>Genesis Melo · Desenvolvedor Backend e Full Stack Júnior</span><div><a href="https://www.linkedin.com/in/genesis-melo/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:genesis.melo4398@hotmail.com">E-mail</a><span>© {new Date().getFullYear()}</span></div></div>
+        <div className="folio-footer__bottom"><span>Genesis Melo · Desenvolvedor Backend e Full Stack Júnior</span><div><a href="https://www.linkedin.com/in/genesis-melo/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/7Genesis" target="_blank" rel="noreferrer">GitHub</a><a href="https://wa.me/5574998055726" target="_blank" rel="noreferrer">WhatsApp</a><a href="mailto:genesis.melo4398@hotmail.com">genesis.melo4398@hotmail.com</a><span>© {new Date().getFullYear()}</span></div></div>
       </footer>
       </PortfolioIdeShell>
     </div>

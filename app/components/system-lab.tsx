@@ -44,8 +44,8 @@ const projects = [
     name: 'App do cidadão SAAE',
     kind: 'Mobile · React Native',
     story:
-      'O aplicativo conecta moradores aos serviços do SAAE. Reescrevi a experiência em React Native e TypeScript; o app está publicado na Google Play e tem 185 testes automatizados.',
-    stack: ['React Native', 'TypeScript', 'API REST', '185 testes'],
+      'O aplicativo conecta moradores aos serviços do SAAE. Reescrevi a experiência em React Native e TypeScript; o app está publicado na Google Play e hoje tem quase 800 instalações e cerca de 500 usuários ativos por mês.',
+    stack: ['React Native', 'TypeScript', 'API REST', '792 instalações'],
     steps: [
       { title: 'Morador acessa', detail: 'Faturas · serviços' },
       { title: 'App organiza', detail: 'React Native' },

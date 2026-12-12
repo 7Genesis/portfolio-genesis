@@ -213,7 +213,7 @@ export function createScreens(IM: Images, F: Fonts) {
     }
     if (ch === 6) {
       const E = [
-        ["2026 — atual", "Estagiário Full Stack · SAAE Juazeiro"],
+        ["2026 — atual", "SAAE (manhã) · Autocenter App (tarde)"],
         ["2025 — atual", "Projetos próprios e freelance"],
         ["2026", "Tráfego pago · Nova Lab"],
         ["2024 — 2025", "Consultor de vendas"],
@@ -282,7 +282,7 @@ export function createScreens(IM: Images, F: Fonts) {
       x.fillText("React Native · TypeScript", 220, 282);
       x.fillStyle = "#ffcab0";
       x.font = sans(600, 26);
-      x.fillText("185 testes automatizados", 40, 430);
+      x.fillText("app: 792 instalações", 40, 430);
     }
     PS.t.needsUpdate = true;
   }

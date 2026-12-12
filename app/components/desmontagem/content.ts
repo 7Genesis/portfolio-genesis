@@ -95,7 +95,7 @@ export const STEPS: Step[] = [
     n: "04",
     kicker: "04 · Produto em produção · celular",
     title: "SAAE: atendimento e app",
-    text: "WhatsApp com IA integrado a um sistema legado, sem solicitações duplicadas, e o app do cidadão na Google Play com 185 testes.",
+    text: "WhatsApp com IA (LLM/RAG) integrado ao GSAN, sem solicitações duplicadas, e o app do cidadão na Google Play, hoje com quase 800 instalações e cerca de 500 usuários ativos por mês.",
     chips: ["Python · Django", "Celery · Redis", "React Native", "TypeScript"],
     actions: [{ label: "Google Play", href: PLAY_STORE, primary: true }],
   },
@@ -121,14 +121,14 @@ export const STEPS: Step[] = [
     n: "07",
     kicker: "07 · Experiência",
     title: "Do atendimento ao código",
-    text: "Estágio no SAAE Juazeiro desde ago/2026 e projetos próprios desde dez/2025, depois de vendas, compras e marketing.",
+    text: "Estagiário no SAAE Juazeiro de manhã e desenvolvedor júnior na Autocenter App à tarde, além de projetos próprios desde dez/2025.",
     actions: [{ label: "Ver experiência completa", modal: "experiencia", primary: true }],
   },
   {
     n: "08",
     kicker: "08 · Contato",
     title: "Vamos conversar?",
-    text: "Procuro vaga remota Full Stack ou Backend, júnior ou pleno.",
+    text: "Procuro vaga remota de desenvolvedor júnior Backend ou Full Stack. Juazeiro/BA, remoto para todo o Brasil.",
     actions: [
       { label: "E-mail", href: `mailto:${EMAIL}`, primary: true },
       { label: "Enviar mensagem", href: WHATSAPP, modal: "msg" },
@@ -145,7 +145,7 @@ export const DOTS = ["Perfil", "Por dentro", "LeadFlow", "SAAE", "Sites", "Dados
 /** Etiquetas flutuantes mostradas na placa aberta (capítulo 2). */
 export const LABELS = [
   { b: "Interface", t: "React · Next.js" },
-  { b: "API", t: "NestJS · Django · .NET" },
+  { b: "API", t: "NestJS · Django · APIs REST" },
   { b: "Dados", t: "PostgreSQL · Redis" },
   { b: "Entrega", t: "Docker · CI" },
 ];
@@ -156,18 +156,18 @@ export const SLIDES: Record<number, string[]> = {
   3: ["Início", "Serviços", "Atendimento", "Faturas"],
   4: ["Starfit · Transnordestina", "ConectaLab", "DocctorMed · Jacarepaguá", "DocctorMed · Caxias do Sul"],
   5: ["StockFlow · site publicado", "StockFlow · CI verde", "CreditFlow · CI verde"],
-  6: ["Estágio no SAAE", "Projetos próprios e freelance", "Tráfego pago", "Vendas"],
+  6: ["Autocenter App · dev júnior", "Estágio no SAAE", "Projetos próprios e freelance", "Tráfego pago"],
 };
 
 // trechos de código mostrados ao lado da cena (HTML estático e confiável)
 export const CODES: string[] = [
-  `<span class="c">// perfil</span>\n<span class="k">const</span> genesis = {\n  role: <span class="s">'Backend e Full Stack Júnior'</span>,\n  stack: [<span class="s">'Node'</span>, <span class="s">'Python'</span>, <span class="s">'C#'</span>],\n  local: <span class="s">'Juazeiro, BA'</span>,\n};`,
+  `<span class="c">// perfil</span>\n<span class="k">const</span> genesis = {\n  role: <span class="s">'Backend e Full Stack Júnior'</span>,\n  stack: [<span class="s">'Python/Django'</span>, <span class="s">'Node/NestJS'</span>, <span class="s">'TypeScript'</span>],\n  local: <span class="s">'Juazeiro, BA'</span>,\n};`,
   `<span class="c">// camadas de um sistema</span>\n<span class="k">const</span> sistema = [\n  <span class="s">'interface'</span>, <span class="s">'api'</span>,\n  <span class="s">'dados'</span>, <span class="s">'entrega'</span>,\n];`,
   `<span class="c">-- LeadFlow: rodízio sem travar</span>\n<span class="k">SELECT</span> id <span class="k">FROM</span> vendedor\n <span class="k">WHERE</span> disponivel\n <span class="k">ORDER BY</span> ultimo_lead\n <span class="k">FOR UPDATE SKIP LOCKED</span>\n <span class="k">LIMIT</span> <span class="n">1</span>;`,
   `<span class="c"># atendimento: sem duplicar</span>\n<span class="k">if</span> solicitacao_aberta(imovel):\n    <span class="k">return</span> avisar_andamento()\nabrir_solicitacao()`,
   `<span class="c">// sites sob demanda</span>\n<span class="k">const</span> entrega = [\n  <span class="s">'levantamento'</span>, <span class="s">'design'</span>,\n  <span class="s">'código'</span>, <span class="s">'deploy'</span>,\n];`,
   `<span class="c">$</span> npm test\n  <span class="s">67 passed</span>\n<span class="c">$</span> gh run list\n  <span class="s">✓ CI</span>  main`,
-  `<span class="c">// carreira</span>\n<span class="k">const</span> carreira = [\n  { <span class="f">2025</span>: <span class="s">'projetos e freelance'</span> },\n  { <span class="f">2026</span>: <span class="s">'estágio no SAAE'</span> },\n];`,
+  `<span class="c">// carreira</span>\n<span class="k">const</span> carreira = [\n  { <span class="f">2025</span>: <span class="s">'projetos e freelance'</span> },\n  { <span class="f">2026</span>: <span class="s">'SAAE + Autocenter App'</span> },\n];`,
   `<span class="k">await</span> <span class="f">contato</span>({\n  email: <span class="s">'${EMAIL}'</span>,\n  linkedin: <span class="s">'in/genesis-melo'</span>,\n  github: <span class="s">'7Genesis'</span>,\n});`,
 ];
 
@@ -279,13 +279,15 @@ export const PROJECTS: Project[] = [
 
 export const STACK: { group: string; items: string[] }[] = [
   { group: "Interface", items: ["React", "Next.js", "React Native", "TypeScript", "Tailwind"] },
-  { group: "API", items: ["Node.js", "NestJS", "Python", "Django", "C# · .NET"] },
+  { group: "API e IA", items: ["Python", "Django", "Node.js", "NestJS", "APIs REST", "LLM/RAG"] },
   { group: "Dados", items: ["PostgreSQL", "Redis", "BullMQ", "Prisma"] },
   { group: "Entrega", items: ["Docker", "GitHub Actions", "Vercel", "Testes automatizados"] },
 ];
 
 export const EXPERIENCE: { when: string; what: string; detail?: string }[] = [
-  { when: "2026 — atual", what: "Estagiário Full Stack · SAAE Juazeiro", detail: "Atendimento por WhatsApp com IA integrado a um sistema legado, sem solicitações duplicadas, e app do cidadão na Google Play com 185 testes." },
+  { when: "nov/2026 — atual", what: "Desenvolvedor Backend e Full Stack Júnior · Autocenter App (tarde)", detail: "Atendimento por WhatsApp com IA integrado ao ERP de autocentros e autopeças: consulta de peças por placa ou modelo/ano/motor, só itens em estoque, encaminhamento por setor e painel de atendimento. NestJS, TypeScript, PostgreSQL e Redis." },
+  { when: "ago/2026 — atual", what: "Estagiário de Desenvolvimento · SAAE Juazeiro (manhã)", detail: "APIs e integrações em Python/Django com o GSAN, atendimento por WhatsApp e webchat com IA (LLM/RAG) sem duplicar solicitações, e app do cidadão em React Native na Google Play, hoje com quase 800 instalações e cerca de 500 usuários ativos por mês." },
+  { when: "em andamento", what: "Formação", detail: "Ciência da Computação, Estácio (ago/2025–2029) · Análise de Dados, EBAC · Power BI e Excel Avançado." },
   { when: "2025 — atual", what: "Projetos próprios e freelance", detail: "LeadFlow Engine, StockFlow e CreditFlow com testes e CI no GitHub Actions; sites e landing pages sob demanda." },
   { when: "2026", what: "Tráfego pago · Nova Lab" },
   { when: "2024 — 2025", what: "Consultor de vendas" },

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Genesis Melo | Desenvolvedor Backend e Full Stack Júnior",
   description:
-    "Desenvolvedor Backend e Full Stack Júnior: APIs, integrações e aplicações web e mobile. Node.js, TypeScript, NestJS, Python, Django, PostgreSQL, React e React Native.",
+    "Desenvolvedor Backend e Full Stack Júnior: APIs REST, integrações e IA aplicada (LLM/RAG), com sistemas em produção no SAAE Juazeiro e na Autocenter App. Python/Django, Node.js/NestJS, TypeScript, PostgreSQL, React/Next.js e React Native. Juazeiro/BA, remoto para todo o Brasil.",
   alternates: { canonical: "/" },
   authors: [{ name: "Genesis Melo", url: siteUrl }],
   keywords: [
@@ -32,11 +32,17 @@ export const metadata: Metadata = {
     "React",
     "React Native",
     "chatbot com IA",
+    "LLM",
+    "RAG",
+    "APIs REST",
+    "Django",
+    "NestJS",
+    "PostgreSQL",
   ],
   openGraph: {
     title: "Genesis Melo | Desenvolvedor Backend e Full Stack Júnior",
     description:
-      "Backend e Full Stack Júnior: APIs, integrações e aplicações web e mobile com Node.js, TypeScript, NestJS, Python, React e PostgreSQL.",
+      "Backend e Full Stack Júnior: APIs REST, integrações e IA aplicada (LLM/RAG) em produção. Python/Django, Node.js/NestJS, TypeScript, PostgreSQL e React. Remoto, Brasil.",
     url: siteUrl,
     siteName: "Genesis Melo — Portfólio",
     locale: "pt_BR",
@@ -46,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Genesis Melo | Desenvolvedor Backend e Full Stack Júnior",
     description:
-      "Backend e Full Stack Júnior: APIs, integrações e aplicações web e mobile com Node.js, TypeScript, NestJS, Python, React e PostgreSQL.",
+      "Backend e Full Stack Júnior: APIs REST, integrações e IA aplicada (LLM/RAG) em produção. Python/Django, Node.js/NestJS, TypeScript, PostgreSQL e React. Remoto, Brasil.",
   },
 };
 
@@ -71,6 +77,9 @@ const personJsonLd = {
     "React",
     "React Native",
     "Chatbots com IA",
+    "LLM",
+    "RAG",
+    "Next.js",
   ],
 };
 
